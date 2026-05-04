@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modern Mobile UX"
+  short_description: "Android Compose UX playbook"
+  default_prompt: "Use $modern-mobile-ux to design an Android Compose screen with modern navigation, state surfaces, and accessibility."
